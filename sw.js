@@ -1,10 +1,10 @@
-const CACHE_NAME = 'dua-khang-phan-ngoclam-v8';
+const CACHE_NAME = 'dua-khang-phan-ngoclam-v9';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
+  './icon-192.png?v=2',
+  './icon-512.png?v=2',
   './logo-128.png'
 ];
 
@@ -29,7 +29,6 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  // Không cache các yêu cầu xác thực Google / Google Sheets API / Apps Script
   if (
     url.origin !== self.location.origin ||
     url.hostname.includes('google.com') ||
@@ -38,7 +37,6 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Chiến lược Cache-first + cập nhật nền cho file cùng origin (kể cả So_tay_A4.pdf khi đã tải 1 lần)
   event.respondWith(
     caches.match(req).then(cached => {
       const networkFetch = fetch(req).then(res => {
