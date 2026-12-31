@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dua-khang-phan-ngoclam-v7';
+const CACHE_NAME = 'dua-khang-phan-ngoclam-v8';
 const CORE_ASSETS = [
   './',
   './index.html',
