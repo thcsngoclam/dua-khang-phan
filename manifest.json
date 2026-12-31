@@ -1,0 +1,26 @@
+{
+  "name": "Dưa Kháng Phấn – Trợ lý vườn xanh (THCS Ngọc Lâm)",
+  "short_name": "Dưa Kháng Phấn",
+  "description": "Hướng dẫn chăm sóc dưa chuột an toàn, giảm hóa chất cho hộ gia đình & vườn trường – Dự án học sinh Trường THCS Ngọc Lâm, phường Bồ Đề, TP. Hà Nội.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f3",
+  "theme_color": "#113e31",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
